@@ -1,0 +1,28 @@
+{
+  "best_experiment_key": "acp_mlc_final_esm2_t6_gatv2_1layer",
+  "best_paper_name": "ACP-MLC Final ESM2_t6 GATv2 1Layer RBF16 8A",
+  "ema_decay": 0.995,
+  "loss_type": "bce",
+  "model_kwargs": {
+    "hidden_dim": 512,
+    "classifier_hidden_dim": 256,
+    "heads": 4,
+    "dropout_rate": 0.0,
+    "modality": "both",
+    "gnn_type": "gatv2",
+    "use_phys": true,
+    "use_residual": true,
+    "use_rbf": true,
+    "pool_type": "max",
+    "fusion_mode": "concat"
+  },
+  "optimizer_kwargs": {
+    "base_lr": 3e-5,
+    "weight_decay": 1e-7
+  },
+  "graph_distance_threshold": 8.0,
+  "num_rbf": 16,
+  "graph_add_sequence_edges": true,
+  "graph_add_self_loops": false,
+  "graph_use_edge_type": false
+}

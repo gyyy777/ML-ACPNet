@@ -1,0 +1,24 @@
+{
+  "source_csv": "/mnt/18T/pengxun_data/train5.23/datasets/ACP-MLC/datamlc.csv",
+  "output_root": "/mnt/18T/pengxun_data/train5.23/datasets/ACP-MLC/ACP-MLC-10fold",
+  "n_samples": 211,
+  "labels": [
+    "Colon",
+    "Breast",
+    "Skin",
+    "Cervix",
+    "Blood",
+    "Lung",
+    "Prostate"
+  ],
+  "seed_search": {
+    "selected_seed": 65,
+    "objective": {
+      "max_abs_test_ratio_delta": 0.06232227488151665,
+      "mean_abs_test_ratio_delta": 0.026830096105654667,
+      "test_size_span": 2,
+      "test_size_std": 0.7000000000000001
+    }
+  },
+  "note": "This fold root was generated with MultilabelStratifiedKFold and seed search."
+}

@@ -1,0 +1,2 @@
+Model,Params(M),FLOPs(G),Inf-Time(ms),AUC,AUC_macro,AUPRC_micro,AUPRC_macro,F1-Score,F1_macro,MCC,ACC,SE,SP,Hamming Loss,Subset Accuracy
+Ours,1.2304 ± 0.0000,0.0350 ± 0.0032,1.6742 ± 0.1213,0.9307 ± 0.0263,0.9223 ± 0.0310,0.9273 ± 0.0337,0.9232 ± 0.0291,0.8643 ± 0.0295,0.8519 ± 0.0304,0.7389 ± 0.0566,0.8679 ± 0.0284,0.8665 ± 0.0549,0.8696 ± 0.0590,0.1321 ± 0.0284,0.6313 ± 0.0860

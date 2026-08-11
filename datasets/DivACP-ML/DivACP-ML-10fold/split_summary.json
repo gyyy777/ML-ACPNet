@@ -1,0 +1,28 @@
+{
+  "source_csv": "/mnt/18T/pengxun_data/train5.23/datasets/DivACP-ML/dataset.csv",
+  "output_root": "/mnt/18T/pengxun_data/train5.23/datasets/DivACP-ML/dataset-10fold",
+  "n_samples": 498,
+  "labels": [
+    "Lung",
+    "Brain",
+    "Blood",
+    "Breast",
+    "Colon",
+    "Other",
+    "Prostate",
+    "Skin",
+    "Cervix",
+    "Liver",
+    "Gastric"
+  ],
+  "seed_search": {
+    "selected_seed": 18,
+    "objective": {
+      "max_abs_test_ratio_delta": 0.027880753784368217,
+      "mean_abs_test_ratio_delta": 0.009047688289234303,
+      "test_size_span": 4,
+      "test_size_std": 1.4696938456699067
+    }
+  },
+  "note": "This fold root was generated with MultilabelStratifiedKFold and seed search."
+}

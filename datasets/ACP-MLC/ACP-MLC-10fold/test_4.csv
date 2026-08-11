@@ -1,0 +1,21 @@
+﻿id,seq,cancertype,cancer_labels,y_multi,num_labels
+seq_002,AAWKWAWAKKWAKAKKWAKAA,"Colon,Breast,Skin","['Colon', 'Breast', 'Skin']","[1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0]",3
+seq_005,AKRHHGYKRKFH,Blood,['Blood'],"[0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]",1
+seq_019,FAKIIAKIAKIAKKIL,"Colon,Breast,Skin,Cervix,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Cervix', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0]",6
+seq_028,FAKKLAKLAKKLAKLALAL,"Colon,Breast,Skin,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 0.0, 0.0, 1.0, 1.0]",5
+seq_035,FAKLLAKALKKLL,"Colon,Breast,Skin,Cervix,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Cervix', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0]",6
+seq_050,FALALKALKKALKKLKKALKKAL,"Colon,Breast,Skin,Cervix,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Cervix', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0]",6
+seq_054,FALLKALKKAL,"Colon,Breast,Skin,Cervix,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Cervix', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0]",6
+seq_061,FLGALFHALSKLL,Lung,['Lung'],"[0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0]",1
+seq_070,FLPLIGRVLSGIL,Blood,['Blood'],"[0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]",1
+seq_085,GIGTKILGGVKTALKGALKELASTYAN,Blood,['Blood'],"[0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]",1
+seq_092,GKWLSLLKHILK,"Colon,Cervix","['Colon', 'Cervix']","[1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]",2
+seq_101,GKWSKILGKLIR,"Colon,Cervix,Blood","['Colon', 'Cervix', 'Blood']","[1.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0]",3
+seq_110,GLFDVIAKVASVIKKL,"Colon,Breast,Skin,Blood,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Blood', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0]",6
+seq_117,GMWSKILGHLIK,"Colon,Cervix","['Colon', 'Cervix']","[1.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]",2
+seq_122,GRKKRRQRRRGGWMWVTNLRTD,Cervix,['Cervix'],"[0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0]",1
+seq_139,KLALKLALKALKAAKLA,"Colon,Breast,Skin,Cervix,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Cervix', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0]",6
+seq_143,KRLRRVWRRWR,Breast,['Breast'],"[0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0]",1
+seq_144,KTKLFKKFAKKLAKKLKKLAKKL,"Colon,Breast,Skin,Cervix,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Cervix', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0]",6
+seq_192,RAGLQFPVGRLLRRLLRRLLR,"Colon,Breast,Skin,Blood,Lung,Prostate","['Colon', 'Breast', 'Skin', 'Blood', 'Lung', 'Prostate']","[1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0]",6
+seq_198,SWLSKTAKKLENSAKKRISEGIAIAIQGGPR,"Colon,Breast,Blood","['Colon', 'Breast', 'Blood']","[1.0, 1.0, 0.0, 0.0, 1.0, 0.0, 0.0]",3

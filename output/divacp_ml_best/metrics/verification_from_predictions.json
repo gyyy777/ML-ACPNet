@@ -1,0 +1,299 @@
+{
+  "run_dir": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best",
+  "model_dir": "ours_protocol",
+  "threshold": 0.5,
+  "tolerance": 1e-08,
+  "folds": [
+    {
+      "fold": "Fold_1",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_1/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_1/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_2",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_2/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_2/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_3",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_3/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_3/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_4",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_4/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_4/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_5",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_5/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_5/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_6",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_6/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_6/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_7",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_7/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_7/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_8",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_8/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_8/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_9",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_9/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_9/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    },
+    {
+      "fold": "Fold_10",
+      "prediction_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_10/predictions/predictions.pkl",
+      "report_file": "/mnt/18T/pengxun_data/train5.23/ML-ACPNet/output/divacp_ml_best/ours_protocol/Fold_10/reports/test_report.json",
+      "max_abs_diff": 0.0,
+      "metric_abs_diffs": {
+        "ACC": 0.0,
+        "SE": 0.0,
+        "SP": 0.0,
+        "AUC": 0.0,
+        "MCC": 0.0,
+        "F1-Score": 0.0,
+        "Hamming Loss": 0.0,
+        "Subset Accuracy": 0.0,
+        "F1_micro": 0.0,
+        "F1_macro": 0.0,
+        "AUC_micro": 0.0,
+        "AUC_macro": 0.0,
+        "AUPRC_micro": 0.0,
+        "AUPRC_macro": 0.0
+      }
+    }
+  ],
+  "max_abs_diff_across_folds": 0.0,
+  "summary_differences": {
+    "ACC": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "SE": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "SP": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "AUC": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "MCC": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "F1-Score": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "Hamming Loss": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "Subset Accuracy": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "F1_micro": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "F1_macro": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "AUC_micro": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "AUC_macro": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "AUPRC_micro": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "AUPRC_macro": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "Params(M)": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "FLOPs(G)": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    },
+    "Inf-Time(ms)": {
+      "mean_abs_diff": 0.0,
+      "std_abs_diff": 0.0
+    }
+  }
+}

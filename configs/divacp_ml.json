@@ -1,0 +1,31 @@
+{
+  "best_experiment_key": "divacp_ml_final_esm2_t6_gatv2_1layer_hidden768_ema0995",
+  "best_paper_name": "DivACP-ML Final ESM2_t6 GATv2 1Layer Hidden768 RBF16 8A EMA0.995",
+  "ema_decay": 0.995,
+  "loss_type": "bce",
+  "model_kwargs": {
+    "hidden_dim": 768,
+    "classifier_hidden_dim": 256,
+    "heads": 4,
+    "dropout_rate": 0.1,
+    "modality": "both",
+    "gnn_type": "gatv2",
+    "use_phys": true,
+    "use_residual": true,
+    "use_rbf": true,
+    "pool_type": "max",
+    "fusion_mode": "concat"
+  },
+  "optimizer_kwargs": {
+    "base_lr": 1e-5,
+    "weight_decay": 0.0
+  },
+  "graph_distance_threshold": 8.0,
+  "num_rbf": 16,
+  "graph_add_sequence_edges": true,
+  "graph_add_self_loops": false,
+  "graph_use_edge_type": false,
+  "selection_note": "User-requested exact rerun config: esm2_t6 + GATv2 + 1 layer + heads4 + hidden768 + cls256 + dropout0.1 + lr1e-5 + ema0.995 + wd0.",
+  "source_model": "esm2_t6",
+  "candidate_rank": 1
+}

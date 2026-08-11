@@ -1,0 +1,149 @@
+{
+  "experiment_overrides": {
+    "script": "experiments/compare_three_models.py",
+    "args": {
+      "models": [
+        "ours"
+      ],
+      "dataset_fold_root": "/mnt/18T/pengxun_data/train5.23/datasets/DivACP-ML/DivACP-ML-10fold",
+      "multi_feature_root": "/mnt/18T/pengxun_data/train5.23/datasets/DivACP-ML/multi_acpnet_features",
+      "output_root": "output/fair_three_model_compare",
+      "run_dir": "/mnt/18T/pengxun_data/train5.23/output/divacp_ml_final_suite_20260611_hidden768/11_single_exact_ema0995",
+      "run_name": "acp_mlc_three_model_fair",
+      "no_timestamp": false,
+      "resume": false,
+      "summarize_only": false,
+      "best_setting_profile": "none",
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "seed": 42,
+      "base_lr": 1e-05,
+      "weight_decay": 0.0,
+      "train_batch_size": 16,
+      "eval_batch_size": 1,
+      "epochs": 300,
+      "patience": 40,
+      "stop_sign": "valid",
+      "graph_distance_threshold": 8.0,
+      "ours_baseline_json": "/mnt/18T/pengxun_data/train5.23/output/divacp_ml_final_suite_20260611_hidden768/00_configs/divacp_ml.json",
+      "ours_pt_root": "/mnt/18T/pengxun_data/train5.23/datasets/DivACP-ML/sequence_embeddings/esm2_t6",
+      "ours_pdb_root": "/mnt/18T/pengxun_data/train5.23/datasets/DivACP-ML/structure_versions/colabfold_af2_ptm/pdb",
+      "ours_ema_decay": 0.995,
+      "auto_prepare_features": false,
+      "auto_feature_model": null,
+      "feature_root": null,
+      "feature_csv_root": null,
+      "feature_batch_size": 1,
+      "feature_device": null,
+      "feature_fp16": false,
+      "overwrite_features": false,
+      "num_workers": 0,
+      "pin_memory": false,
+      "persistent_workers": false,
+      "prefetch_factor": null,
+      "torch_num_threads": 2,
+      "torch_num_interop_threads": 1,
+      "duo_stage1_lr": 1e-05,
+      "duo_stage2_lr": 1e-06,
+      "duo_batch_size": 32,
+      "duo_epochs": 300,
+      "duo_patience": 20,
+      "duo_bagging_k": 5,
+      "duo_bagging_ratio": 0.8,
+      "multi_base_lr": 0.0001,
+      "multi_dropout": 0.15,
+      "aaindex_csv": "/mnt/18T/pengxun_data/train5.23/baseline/Multi_ACPNet/Multi_ACPNet-main/aaindex1.csv",
+      "multi_contact_threshold": 10,
+      "multi_train_batch_size": 32,
+      "multi_eval_batch_size": 1,
+      "multi_weight_decay": 0.0,
+      "profile_num_batches": 8,
+      "profile_warmup": 2,
+      "profile_timing_repeats": 10,
+      "val_split_strategy": "multilabel_stratified",
+      "val_ratio": 0.2
+    },
+    "classes": [
+      "Lung",
+      "Brain",
+      "Blood",
+      "Breast",
+      "Colon",
+      "Other",
+      "Prostate",
+      "Skin",
+      "Cervix",
+      "Liver",
+      "Gastric"
+    ],
+    "protocol_summary": {
+      "dataset_fold_root": "/mnt/18T/pengxun_data/train5.23/datasets/DivACP-ML/DivACP-ML-10fold",
+      "folds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "models": [
+        "ours"
+      ],
+      "outer_split": "precomputed train_i/test_i files from dataset_fold_root",
+      "validation_split": "MultilabelStratifiedShuffleSplit(target_val_ratio=0.2, random_state=seed + fold_idx)",
+      "seed_strategy": "base_seed_plus_fold_idx",
+      "val_split_strategy": "multilabel_stratified",
+      "val_ratio": 0.2,
+      "epochs": 300,
+      "patience": 40,
+      "stop_sign": "valid",
+      "eval_threshold": 0.5,
+      "metric_function": "metric.evaluate_all_metrics",
+      "complexity_metrics": {
+        "enabled": true,
+        "metrics": [
+          "Params(M)",
+          "FLOPs(G)",
+          "Inf-Time(ms)"
+        ],
+        "profile_num_batches": 8,
+        "profile_warmup": 2,
+        "profile_timing_repeats": 10
+      },
+      "best_setting_profile": "none",
+      "ours_ema_decay": 0.995,
+      "feature_cache": null,
+      "notes": [
+        "DUO keeps its original sequence encoder/model path.",
+        "DUO multiclass uses stage1 lr=1e-05, stage2 lr=1e-06, batch=32, epochs=300, patience=20, bagging k=5, bootstrap ratio=0.8, soft voting.",
+        "Multi_ACPNet uses baseline/Multi_ACPNet/Multi_ACPNet-main/predict_data for esmc_600m + npz_no_hhm.",
+        "Multi_ACPNet uses lr=0.0001, dropout=0.15, D_th=10A, batch=32, eval_batch=1, weight_decay=0.0, TopKPooling ratio=0.5.",
+        "Ours uses current graph/PT path with fair baseline config."
+      ]
+    },
+    "model_dirs": {
+      "ours": "ours_protocol",
+      "duo": "duo_original_protocol",
+      "multi_acpnet_original": "multi_acpnet_original_protocol"
+    },
+    "model_display_names": {
+      "ours": "Ours",
+      "duo": "DUO-ACP",
+      "multi_acpnet_original": "Multi-ACPNet"
+    }
+  }
+}

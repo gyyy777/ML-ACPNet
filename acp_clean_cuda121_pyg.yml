@@ -1,0 +1,36 @@
+name: acp_clean
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8.13
+  - pip=24.2
+  - setuptools
+  - wheel
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - --find-links https://data.pyg.org/whl/torch-2.4.0+cu121.html
+      - torch==2.4.1+cu121
+      - torchvision==0.19.1+cu121
+      - torchaudio==2.4.1+cu121
+      - torch-geometric==2.6.1
+      - torch-scatter==2.1.2+pt24cu121
+      - torch-sparse==0.6.18+pt24cu121
+      - torch-cluster==1.6.3+pt24cu121
+      - torch-spline-conv==1.2.2+pt24cu121
+      - numpy==1.24.4
+      - pandas==2.0.3
+      - scipy==1.10.1
+      - scikit-learn==1.3.2
+      - matplotlib==3.7.5
+      - seaborn==0.13.2
+      - biopython==1.83
+      - tqdm==4.67.1
+      - fair-esm==2.0.0
+      - pyteomics==4.7.5
+      - iterative-stratification==0.1.9
+      - openpyxl==3.1.5
+      - xgboost==2.1.4
+      - notebook==7.2.2
+      - ipykernel==6.29.5
+      - nbconvert==7.16.4
