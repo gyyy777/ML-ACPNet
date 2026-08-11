@@ -128,10 +128,10 @@ output/<run>/
 
 Compact reported performance from `paper_table.csv`:
 
-| Dataset | AUC | AUPRC_micro | F1-Score | MCC | ACC |
+| Dataset | AUC | F1-Score | MCC | ACC |
 | --- | --- | --- | --- | --- | --- |
-| ACP-MLC | 0.9307 +/- 0.0263 | 0.9273 +/- 0.0337 | 0.8643 +/- 0.0295 | 0.7389 +/- 0.0566 | 0.8679 +/- 0.0284 |
-| DivACP-ML | 0.9139 +/- 0.0252 | 0.8029 +/- 0.0506 | 0.7243 +/- 0.0490 | 0.6699 +/- 0.0540 | 0.9005 +/- 0.0149 |
+| ACP-MLC | 0.9307 +/- 0.0263 | 0.8643 +/- 0.0295 | 0.7389 +/- 0.0566 | 0.8679 +/- 0.0284 |
+| DivACP-ML | 0.9139 +/- 0.0252 | 0.7243 +/- 0.0490 | 0.6699 +/- 0.0540 | 0.9005 +/- 0.0149 |
 
 Full fold-level and mean/std results are in the corresponding `metrics/`
 directories.
